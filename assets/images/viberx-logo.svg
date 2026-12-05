@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF2A8"/><stop offset="0.42" stop-color="#D4AF37"/><stop offset="1" stop-color="#8F6919"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1A1A"/><stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000" flood-opacity="0.7"/></filter>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#glass)"/>
+  <rect x="28" y="28" width="968" height="968" rx="196" fill="none" stroke="#D4AF37" stroke-opacity="0.18" stroke-width="8"/>
+  <g filter="url(#shadow)" fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M170 512h92l58-230 118 460 112-230 62 230 74-460 70 230h98" stroke-width="54"/>
+  </g>
+  <circle cx="512" cy="512" r="330" fill="none" stroke="#D4AF37" stroke-opacity="0.12" stroke-width="16"/>
+  <text x="512" y="920" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="10" fill="#F7F7F7">VIBERX</text>
+  <text x="845" y="918" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#D4AF37">™</text>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "VibeRx™",
+    "slug": "viberx",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "viberx",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/images/VibeRx Logo.png",
+    "splash": {
+      "image": "./assets/images/VibeRx Splash screen.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020817"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/VibeRx Logo.png"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/VibeRx Logo.png",
+        "backgroundColor": "#020817"
+      },
+      "permissions": [
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WAKE_LOCK"
+      ],
+      "package": "com.viberx.media"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/VibeRx Splash screen.png",
+          "imageWidth": 380,
+          "resizeMode": "contain",
+          "backgroundColor": "#020817"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8cebf482-a653-46d5-8b71-dae0c304da30"
+      }
+    }
+  }
+}
